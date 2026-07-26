@@ -49,6 +49,11 @@
 - day43_金融体量数据分析.py      # 金融类表格数据清洗、指标计算综合练习
 - day44_基础质量分析.py          # 数据质量检查、异常值简单识别处理
 - day45_matplotlib折线图.py      # matplotlib基础折线绘制，数据分析可视化入门
+- day46_matplotlib柱状图.py    # matplotlib柱状图绘制
+- day47_matplotlib饼图.py      # matplotlib饼图绘制
+- day48_matplotlib散点图.py    # matplotlib散点图绘制
+- day49_轴线图.py              # matplotlib折线/轴线图绘制
+- day50_综合案例.py            # pandas+matplotlib数据分析综合实战
 ## 每日更新规则
 1. 每日学习完成后新增对应dayXX文件，同步更新本README目录清单
 2. 提交备注格式：`DayX + 当日学习知识点总结`
