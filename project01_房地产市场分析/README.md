@@ -53,3 +53,8 @@ project01_房地产市场分析
 2. 能够使用基础统计学指标开展探索性数据分析；
 
 3. 建立规范代码工程思维，将计算逻辑、可视化、执行入口分层封装，代码结构清晰规范。
+
+## 可视化成果预览
+![相关性热力图] (https://github.com/user-attachments/assets/50195619-5dab-4d49-aa1b-272ce0189ff2)
+![房价分布直方图](https://github.com/user-attachments/assets/6ff4b91c-9ff2-4d3d-a805-2a48eb1ef8c6)
+![不同朝向房价箱线图](https://github.com/user-attachments/assets/835095b2-c63a-41f8-98ed-97aab7e64d0a)
