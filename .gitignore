@@ -1,0 +1,18 @@
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode配置
+.vscode/
+*.code-workspace
+
+# Windows系统文件
+.DS_Store
+Thumbs.db
+
+# ========== 房地产项目 需要忽略的内容 ==========
+project01_房地产市场分析/data/*.csv
+project01_房地产市场分析/output/*.png
+project01_房地产市场分析/__pycache__/
